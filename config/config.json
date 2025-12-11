@@ -1,0 +1,48 @@
+{
+  "chatbot": {
+    "name": "Customer Support Assistant",
+    "version": "1.0.0",
+    "description": "AI-powered customer support chatbot for e-commerce and SaaS",
+    "max_conversation_length": 100,
+    "auto_escalate_threshold": 0.7
+  },
+  "nlp": {
+    "model": "rule_based",
+    "confidence_threshold": 0.3,
+    "enable_sentiment_analysis": true,
+    "sentiment_threshold": 0.6
+  },
+  "crm": {
+    "provider": "mock",
+    "api_key": "${CRM_API_KEY}",
+    "instance_url": "${CRM_INSTANCE_URL}",
+    "enabled": true,
+    "auto_log_interactions": true
+  },
+  "analytics": {
+    "enabled": true,
+    "log_directory": "logs",
+    "export_formats": ["json", "csv"],
+    "retention_days": 90
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false,
+    "max_request_size": 1048576,
+    "timeout": 30
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "log_file": "logs/chatbot.log"
+  },
+  "features": {
+    "faq_support": true,
+    "product_recommendations": true,
+    "troubleshooting": true,
+    "escalation": true,
+    "sentiment_tracking": true,
+    "conversation_export": true
+  }
+}
